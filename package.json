@@ -1,0 +1,29 @@
+{
+  "name": "@superinstance/mudra-bridge-core",
+  "version": "0.1.0",
+  "description": "Gesture vocabulary, voice synonyms, and 4 preset gesture-to-action mappings for the Mudra vessel bridge. JavaScript port of mudra-vessel-bridge/src/mappings.py.",
+  "main": "index.js",
+  "files": ["index.js", "README.md"],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "mudra",
+    "neural-wristband",
+    "gestures",
+    "fishing",
+    "vessel",
+    "nmea",
+    "voice-commands"
+  ],
+  "author": "Casey Digennaro <superinstance@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SuperInstance/mudra-vessel-bridge.git"
+  },
+  "homepage": "https://github.com/SuperInstance/mudra-vessel-bridge",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
